@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parrilla Porteña — Posadas, Misiones</title>
+  <meta name="description" content="Parrilla Porteña - Parrilla tradicional en Posadas, Misiones. Reservas, menú y contacto." />
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Pequeñas personalizaciones */
+    .whatsapp-pulse { animation: pulse 2s infinite; }
+    @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.08); } 100% { transform: scale(1); } }
+    /* Smooth scroll for browsers that don't support CSS smooth behavior */
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="antialiased text-gray-900 bg-gradient-to-b from-amber-50 to-white">
+  <!-- NAVBAR -->
+  <header class="fixed w-full z-30 bg-white/80 backdrop-blur-md shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <div class="text-2xl font-extrabold text-rose-700">Parrilla Porteña</div>
+          <div class="text-sm text-gray-600">Posadas · Misiones</div>
+        </div>
+        <nav class="hidden md:flex gap-6 items-center">
+          <a href="#inicio" class="hover:underline">Inicio</a>
+          <a href="#menu" class="hover:underline">Menú</a>
+          <a href="#destacados" class="hover:underline">Destacados</a>
+          <a href="#reservas" class="hover:underline">Reservas</a>
+          <a href="#contacto" class="hover:underline">Contacto</a>
+        </nav>
+        <div class="md:hidden">
+          <button id="btn-mobile" aria-label="Abrir menú" class="p-2">
+            <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="hidden md:hidden border-t">
+      <div class="px-4 py-4 flex flex-col gap-3">
+        <a href="#inicio" class="block">Inicio</a>
+        <a href="#menu" class="block">Menú</a>
+        <a href="#destacados" class="block">Destacados</a>
+        <a href="#reservas" class="block">Reservas</a>
+        <a href="#contacto" class="block">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="pt-20">
+    <!-- HERO / BANNER -->
+    <section id="inicio" class="relative h-[60vh] md:h-[70vh] bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=0f1f7f3a2b2a7705e3f4d9f0f4a1c5b2');">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/20"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+        <div class="text-white max-w-2xl">
+          <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight">Parrilla Porteña</h1>
+          <p class="mt-4 text-lg md:text-xl">Sabor auténtico de la parrilla en Posadas — cortes seleccionados, empanadas caseras y una experiencia argentina irrepetible.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#menu" class="px-4 py-2 bg-rose-600 hover:bg-rose-700 rounded text-white shadow">Ver Menú</a>
+            <a href="#reservas" class="px-4 py-2 border border-white/60 rounded text-white bg-white/10 hover:bg-white/20">Reservar Mesa</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTACADOS -->
+    <section id="destacados" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="text-2xl font-bold mb-6">Destacados</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1 -->
+        <article class="bg-white shadow rounded overflow-hidden hover:scale-[1.02] transition">
+          <img src="X (1).jpeg" alt="Bife de chorizo" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-semibold">Bife de chorizo</h3>
+            <p class="text-sm text-gray-600">Corte jugoso, asado a las brasas, servido con papas rústicas y chimichurri.</p>
+            <div class="mt-3 flex items-center justify-between">
+              <div class="font-bold">ARS $5.800</div>
+             
+            </div>
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article class="bg-white shadow rounded overflow-hidden hover:scale-[1.02] transition">
+          <img src="Provoleta (Grilled Argentinian Cheese Recipe) - Whisked Away Kitchen (1).jpeg" alt="Provoleta" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-semibold">Provoleta con orégano</h3>
+            <p class="text-sm text-gray-600">Provoleta fundida con chimichurri y tostadas crocantes.</p>
+            <div class="mt-3 flex items-center justify-between">
+              <div class="font-bold">ARS $1.750</div>
+             
+            </div>
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article class="bg-white shadow rounded overflow-hidden hover:scale-[1.02] transition">
+          <img src="EMPANADAS SALTEÑAS (1).jpeg" alt="Empanadas" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-semibold">Empanadas salteñas (x3)</h3>
+            <p class="text-sm text-gray-600">Relleno tradicional: carne, cebolla, especias y huevo duro.</p>
+            <div class="mt-3 flex items-center justify-between">
+              <div class="font-bold">ARS $680</div>
+             
+            </div>
+          </div>
+        </article>
+        <!-- Card 4 -->
+        <article class="bg-white shadow rounded overflow-hidden hover:scale-[1.02] transition">
+          <img src="Ojo de bife_ recetas para cocinar el corte de carne más jugoso de forma rápida y exquisita (1).jpeg" alt="Ojo de bife" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-semibold">Ojo de bife</h3>
+            <p class="text-sm text-gray-600">Corte premium, jugoso y con punto perfecto.</p>
+            <div class="mt-3 flex items-center justify-between">
+              <div class="font-bold">ARS $7.200</div>
+
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MENU COMPLETO -->
+    <section id="menu" class="bg-amber-50 py-12">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-bold mb-6">Menú</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="font-semibold">Entradas & Para compartir</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex justify-between"><span>Provoleta con orégano</span><span>ARS $1.750</span></li>
+              <li class="flex justify-between"><span>Empanadas criollas (x3)</span><span>ARS $680</span></li>
+              <li class="flex justify-between"><span>Chorizo parrillero</span><span>ARS $1.150</span></li>
+              <li class="flex justify-between"><span>Ensalada mixta</span><span>ARS $950</span></li>
+            </ul>
+
+            <h3 class="font-semibold mt-6">Parrilla — Cortes</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex justify-between"><span>Bife de chorizo</span><span>ARS $5.800</span></li>
+              <li class="flex justify-between"><span>Ojo de bife</span><span>ARS $7.200</span></li>
+              <li class="flex justify-between"><span>Asado de tira</span><span>ARS $5.200</span></li>
+              <li class="flex justify-between"><span>Vacío</span><span>ARS $5.900</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold">Guarniciones & Especialidades</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex justify-between"><span>Papas rústicas</span><span>ARS $680</span></li>
+              <li class="flex justify-between"><span>Provoleta con miel</span><span>ARS $1.850</span></li>
+              <li class="flex justify-between"><span>Mollejas de cerdo</span><span>ARS $2.450</span></li>
+              <li class="flex justify-between"><span>Chimichurri casero</span><span>ARS $150</span></li>
+            </ul>
+
+            <h3 class="font-semibold mt-6">Postres y Bebidas</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex justify-between"><span>Flan casero con dulce</span><span>ARS $650</span></li>
+              <li class="flex justify-between"><span>Panqueque de banana</span><span>ARS $720</span></li>
+              <li class="flex justify-between"><span>Gaseosas 500ml</span><span>ARS $420</span></li>
+              <li class="flex justify-between"><span>Vino Malbec copa</span><span>ARS $1.150</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVAS -->
+    <section id="reservas" class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="text-2xl font-bold mb-6">Reservas</h2>
+      <p class="text-sm text-gray-600 mb-4">Reservá tu mesa fácilmente. Reserva VIP: mesa preferencial o parrilla privada (consulte disponibilidad).</p>
+      <form id="reserva-form" class="bg-white shadow p-6 rounded grid grid-cols-1 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <input required name="nombre" id="nombre" placeholder="Nombre completo" class="p-3 border rounded" />
+          <input required name="telefono" id="telefono" placeholder="Teléfono (ej: 3764 514501)" class="p-3 border rounded" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <input required type="date" name="fecha" id="fecha" class="p-3 border rounded" />
+          <input required type="time" name="hora" id="hora" class="p-3 border rounded" />
+          <input required type="number" min="1" value="2" name="personas" id="personas" class="p-3 border rounded" placeholder="Personas" />
+        </div>
+        <div>
+          <select name="tipo" id="tipo" class="p-3 border rounded w-full">
+            <option value="normal">Reserva Normal</option>
+            <option value="vip">Reserva VIP</option>
+          </select>
+        </div>
+        <div>
+          <textarea name="notas" id="notas" rows="3" placeholder="Notas / alergias / celebración" class="p-3 border rounded w-full"></textarea>
+        </div>
+        <div class="flex items-center gap-3">
+          <button type="submit" class="px-4 py-2 bg-rose-600 text-white rounded">Enviar Reserva</button>
+          <div id="reserta-msg" class="text-sm text-green-600 hidden">Reserva enviada. Te llamamos para confirmar.</div>
+        </div>
+      </form>
+    </section>
+
+    <!-- UBICACIÓN Y CONTACTO -->
+    <section id="contacto" class="bg-white py-12">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="font-semibold">Ubicación</h3>
+          <p class="text-sm text-gray-600 mb-3">Av. Roque Sáenz Peña 1234, Posadas, Misiones</p>
+          <div class="w-full h-64 overflow-hidden rounded">
+            <!-- Iframe de Google Maps (ubicación genérica en Posadas) -->
+            <iframe class="w-full h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Roque+S%C3%A1enz+Pe%C3%B1a+1234+Posadas+Misiones&output=embed"></iframe>
+          </div>
+          <div class="mt-4 text-sm">
+            <p><strong>Horario:</strong> Lun-Dom 12:00 - 16:00 · 20:00 - 00:00</p>
+            <p class="mt-1"><strong>WhatsApp:</strong> +54 3764 514501</p>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-semibold">Contacto</h3>
+          <p class="text-sm text-gray-600 mb-4">Para eventos privados y pedidos especiales comunicate por WhatsApp o por teléfono.</p>
+          <div class="bg-amber-50 p-4 rounded">
+            <p class="text-sm"><strong>Teléfono:</strong> +54 3764 514501</p>
+            <p class="text-sm mt-2"><strong>Email:</strong>tachilelisandro12@gmail.com</p>
+            <p class="text-sm mt-2"><strong>Dirección:</strong> Av. Roque Sáenz Peña 1234, Posadas</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-rose-900 text-white py-6">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>
+          <div class="font-bold">Parrilla Porteña</div>
+          <div class="text-sm">Av. Roque Sáenz Peña 1234 · Posadas, Misiones</div>
+        </div>
+        <div class="text-sm">© <span id="year"></span> Parrilla Porteña · Todos los derechos reservados</div>
+        <div class="text-sm">Contact: +54 3764 514501</div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- BOTON WHATSAPP FLOTANTE -->
+  <a aria-label="WhatsApp" href="https://wa.me/543764514501" target="_blank" class="fixed right-6 bottom-6 z-40 flex items-center justify-center w-14 h-14 rounded-full shadow-lg whatsapp-pulse bg-green-500 text-white">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2C6.51 2 2 6.48 2 12c0 1.85.48 3.58 1.33 5.12L2 22l4.99-1.31C8.4 21.01 10.17 21.5 12 21.5 17.52 21.5 22 17.02 22 11.5 22 6.48 17.52 2 12.03 2zM12 19c-1.75 0-3.47-.45-4.98-1.31L6 17l-.77-1.22C4.45 14.46 4 13.24 4 12c0-4.42 3.58-8 8-8s8 3.58 8 8-3.58 8-8 8z"/></svg>
+  </a>
+
+  <script>
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const btnMobile = document.getElementById('btn-mobile');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+    btnMobile.addEventListener('click', ()=>{
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+
+    // Reserva form handling & validation
+    const reservaForm = document.getElementById('reserva-form');
+    const resertaMsg = document.getElementById('reserta-msg');
+    reservaForm.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const telefono = document.getElementById('telefono').value.trim();
+      const fecha = document.getElementById('fecha').value;
+      const hora = document.getElementById('hora').value;
+      const personas = parseInt(document.getElementById('personas').value, 10);
+      if(!nombre || !telefono || !fecha || !hora || !personas){
+        alert('Por favor completá todos los campos requeridos.');
+        return;
+      }
+      // Validación simple de fecha (no reservar en pasado)
+      const ahora = new Date();
+      const fechaHora = new Date(fecha + 'T' + hora);
+      if(fechaHora < ahora){
+        alert('La fecha y hora seleccionadas están en el pasado. Elegí otra.');
+        return;
+      }
+
+      // Mostrar confirmación simple
+      resertaMsg.classList.remove('hidden');
+      setTimeout(()=>{ resertaMsg.classList.add('hidden'); }, 6000);
+      reservaForm.reset();
+
+      // Opcional: enviar a backend
+      // fetch('/api/reservas', { method: 'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({nombre, telefono, fecha, hora, personas}) })
+      //  .then(r=>r.json()).then(res=>console.log(res)).catch(err=>console.error(err));
+    });
+
+    // Smooth scroll for internal links (extra safety)
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); mobileMenu.classList.add('hidden'); iconOpen.classList.remove('hidden'); iconClose.classList.add('hidden'); }
+      });
+    });
+  </script>
+</body>
+</html>
